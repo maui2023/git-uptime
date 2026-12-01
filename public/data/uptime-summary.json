@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-11-30T15:59:03.502261+00:00",
-  "overall_uptime_30d": 99.78,
+  "generated_at": "2026-12-01T06:35:23.281707+00:00",
+  "overall_uptime_30d": 99.12,
   "monitors": {
     "sabily-main": {
       "id": "sabily-main",
@@ -8,17 +8,10 @@
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
       "uptime_30d": 100.0,
-      "avg_response_time_24h": 1726.5,
-      "total_checks_30d": 91,
-      "successful_checks_30d": 91,
+      "avg_response_time_24h": 1638.2,
+      "total_checks_30d": 92,
+      "successful_checks_30d": 92,
       "daily_history": [
-        {
-          "date": "2026-11-01",
-          "uptime_percentage": null,
-          "status": "NODATA",
-          "total_checks": 0,
-          "successful_checks": 0
-        },
         {
           "date": "2026-11-02",
           "uptime_percentage": null,
@@ -221,26 +214,26 @@
           "status": "UP",
           "total_checks": 2,
           "successful_checks": 2
+        },
+        {
+          "date": "2026-12-01",
+          "uptime_percentage": 100.0,
+          "status": "UP",
+          "total_checks": 1,
+          "successful_checks": 1
         }
       ]
     },
     "mpanel": {
       "id": "mpanel",
       "name": "MPanel Hosting",
-      "uptime_24h": 100.0,
-      "uptime_7d": 100.0,
-      "uptime_30d": 100.0,
-      "avg_response_time_24h": 1089.0,
-      "total_checks_30d": 91,
+      "uptime_24h": 50.0,
+      "uptime_7d": 95.0,
+      "uptime_30d": 98.91,
+      "avg_response_time_24h": 1117.3,
+      "total_checks_30d": 92,
       "successful_checks_30d": 91,
       "daily_history": [
-        {
-          "date": "2026-11-01",
-          "uptime_percentage": null,
-          "status": "NODATA",
-          "total_checks": 0,
-          "successful_checks": 0
-        },
         {
           "date": "2026-11-02",
           "uptime_percentage": null,
@@ -443,6 +436,13 @@
           "status": "UP",
           "total_checks": 2,
           "successful_checks": 2
+        },
+        {
+          "date": "2026-12-01",
+          "uptime_percentage": 0.0,
+          "status": "DOWN",
+          "total_checks": 1,
+          "successful_checks": 0
         }
       ]
     },
@@ -452,17 +452,10 @@
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
       "uptime_30d": 100.0,
-      "avg_response_time_24h": 56.5,
-      "total_checks_30d": 91,
-      "successful_checks_30d": 91,
+      "avg_response_time_24h": 89.9,
+      "total_checks_30d": 92,
+      "successful_checks_30d": 92,
       "daily_history": [
-        {
-          "date": "2026-11-01",
-          "uptime_percentage": null,
-          "status": "NODATA",
-          "total_checks": 0,
-          "successful_checks": 0
-        },
         {
           "date": "2026-11-02",
           "uptime_percentage": null,
@@ -665,26 +658,26 @@
           "status": "UP",
           "total_checks": 2,
           "successful_checks": 2
+        },
+        {
+          "date": "2026-12-01",
+          "uptime_percentage": 100.0,
+          "status": "UP",
+          "total_checks": 1,
+          "successful_checks": 1
         }
       ]
     },
     "commit-kpst": {
       "id": "commit-kpst",
       "name": "Commit KPST",
-      "uptime_24h": 100.0,
-      "uptime_7d": 100.0,
-      "uptime_30d": 100.0,
-      "avg_response_time_24h": 1323.3,
-      "total_checks_30d": 87,
+      "uptime_24h": 50.0,
+      "uptime_7d": 95.0,
+      "uptime_30d": 98.86,
+      "avg_response_time_24h": 1371.7,
+      "total_checks_30d": 88,
       "successful_checks_30d": 87,
       "daily_history": [
-        {
-          "date": "2026-11-01",
-          "uptime_percentage": null,
-          "status": "NODATA",
-          "total_checks": 0,
-          "successful_checks": 0
-        },
         {
           "date": "2026-11-02",
           "uptime_percentage": null,
@@ -887,26 +880,26 @@
           "status": "UP",
           "total_checks": 2,
           "successful_checks": 2
+        },
+        {
+          "date": "2026-12-01",
+          "uptime_percentage": 0.0,
+          "status": "DOWN",
+          "total_checks": 1,
+          "successful_checks": 0
         }
       ]
     },
     "sabily-ai": {
       "id": "sabily-ai",
       "name": "Sabily AI",
-      "uptime_24h": 100.0,
-      "uptime_7d": 100.0,
-      "uptime_30d": 98.85,
-      "avg_response_time_24h": 1409.5,
-      "total_checks_30d": 87,
+      "uptime_24h": 50.0,
+      "uptime_7d": 95.0,
+      "uptime_30d": 97.73,
+      "avg_response_time_24h": 1395.4,
+      "total_checks_30d": 88,
       "successful_checks_30d": 86,
       "daily_history": [
-        {
-          "date": "2026-11-01",
-          "uptime_percentage": null,
-          "status": "NODATA",
-          "total_checks": 0,
-          "successful_checks": 0
-        },
         {
           "date": "2026-11-02",
           "uptime_percentage": null,
@@ -1109,102 +1102,19 @@
           "status": "UP",
           "total_checks": 2,
           "successful_checks": 2
+        },
+        {
+          "date": "2026-12-01",
+          "uptime_percentage": 0.0,
+          "status": "DOWN",
+          "total_checks": 1,
+          "successful_checks": 0
         }
       ]
     }
   },
   "charts": {
     "response_time_24h": [
-      {
-        "time": "16:00",
-        "datetime": "2026-11-29 16:00",
-        "iso": "2026-11-29T16:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "17:00",
-        "datetime": "2026-11-29 17:00",
-        "iso": "2026-11-29T17:00:00Z",
-        "avg_ms": 1119.8
-      },
-      {
-        "time": "18:00",
-        "datetime": "2026-11-29 18:00",
-        "iso": "2026-11-29T18:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "19:00",
-        "datetime": "2026-11-29 19:00",
-        "iso": "2026-11-29T19:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "20:00",
-        "datetime": "2026-11-29 20:00",
-        "iso": "2026-11-29T20:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "21:00",
-        "datetime": "2026-11-29 21:00",
-        "iso": "2026-11-29T21:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "22:00",
-        "datetime": "2026-11-29 22:00",
-        "iso": "2026-11-29T22:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "23:00",
-        "datetime": "2026-11-29 23:00",
-        "iso": "2026-11-29T23:00:00Z",
-        "avg_ms": 1092.2
-      },
-      {
-        "time": "00:00",
-        "datetime": "2026-11-30 00:00",
-        "iso": "2026-11-30T00:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "01:00",
-        "datetime": "2026-11-30 01:00",
-        "iso": "2026-11-30T01:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "02:00",
-        "datetime": "2026-11-30 02:00",
-        "iso": "2026-11-30T02:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "03:00",
-        "datetime": "2026-11-30 03:00",
-        "iso": "2026-11-30T03:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "04:00",
-        "datetime": "2026-11-30 04:00",
-        "iso": "2026-11-30T04:00:00Z",
-        "avg_ms": 1104.4
-      },
-      {
-        "time": "05:00",
-        "datetime": "2026-11-30 05:00",
-        "iso": "2026-11-30T05:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "06:00",
-        "datetime": "2026-11-30 06:00",
-        "iso": "2026-11-30T06:00:00Z",
-        "avg_ms": null
-      },
       {
         "time": "07:00",
         "datetime": "2026-11-30 07:00",
@@ -1258,13 +1168,99 @@
         "datetime": "2026-11-30 15:00",
         "iso": "2026-11-30T15:00:00Z",
         "avg_ms": 1167.5
+      },
+      {
+        "time": "16:00",
+        "datetime": "2026-11-30 16:00",
+        "iso": "2026-11-30T16:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "17:00",
+        "datetime": "2026-11-30 17:00",
+        "iso": "2026-11-30T17:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "18:00",
+        "datetime": "2026-11-30 18:00",
+        "iso": "2026-11-30T18:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "19:00",
+        "datetime": "2026-11-30 19:00",
+        "iso": "2026-11-30T19:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "20:00",
+        "datetime": "2026-11-30 20:00",
+        "iso": "2026-11-30T20:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "21:00",
+        "datetime": "2026-11-30 21:00",
+        "iso": "2026-11-30T21:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "22:00",
+        "datetime": "2026-11-30 22:00",
+        "iso": "2026-11-30T22:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "23:00",
+        "datetime": "2026-11-30 23:00",
+        "iso": "2026-11-30T23:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "00:00",
+        "datetime": "2026-12-01 00:00",
+        "iso": "2026-12-01T00:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "01:00",
+        "datetime": "2026-12-01 01:00",
+        "iso": "2026-12-01T01:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "02:00",
+        "datetime": "2026-12-01 02:00",
+        "iso": "2026-12-01T02:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "03:00",
+        "datetime": "2026-12-01 03:00",
+        "iso": "2026-12-01T03:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "04:00",
+        "datetime": "2026-12-01 04:00",
+        "iso": "2026-12-01T04:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "05:00",
+        "datetime": "2026-12-01 05:00",
+        "iso": "2026-12-01T05:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "06:00",
+        "datetime": "2026-12-01 06:00",
+        "iso": "2026-12-01T06:00:00Z",
+        "avg_ms": 751.5
       }
     ],
     "availability_30d": [
-      {
-        "date": "2026-11-01",
-        "uptime_percentage": null
-      },
       {
         "date": "2026-11-02",
         "uptime_percentage": null
@@ -1380,13 +1376,13 @@
       {
         "date": "2026-11-30",
         "uptime_percentage": 100.0
+      },
+      {
+        "date": "2026-12-01",
+        "uptime_percentage": 40.0
       }
     ],
     "incident_frequency_30d": [
-      {
-        "date": "2026-11-01",
-        "count": 0
-      },
       {
         "date": "2026-11-02",
         "count": 0
@@ -1501,6 +1497,10 @@
       },
       {
         "date": "2026-11-30",
+        "count": 0
+      },
+      {
+        "date": "2026-12-01",
         "count": 0
       }
     ]
