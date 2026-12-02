@@ -1,6 +1,24 @@
 {
-  "last_updated": "2026-12-01T06:35:23.285013+00:00",
-  "total_incidents": 0,
-  "active_incidents": 0,
-  "incidents": []
+  "last_updated": "2026-12-02T03:28:37.332203+00:00",
+  "total_incidents": 1,
+  "active_incidents": 1,
+  "incidents": [
+    {
+      "id": "inc-sabily-ai-20261202T032836",
+      "monitor_id": "sabily-ai",
+      "monitor_name": "Sabily AI",
+      "started_at": "2026-12-02T03:28:36.098661+00:00",
+      "resolved_at": null,
+      "duration_seconds": null,
+      "status": "investigating",
+      "error_description": "Connection failed: [Errno 111] Connection refused",
+      "updates": [
+        {
+          "timestamp": "2026-12-02T03:28:36.098661+00:00",
+          "status": "investigating",
+          "message": "Outage detected: Connection failed: [Errno 111] Connection refused"
+        }
+      ]
+    }
+  ]
 }
