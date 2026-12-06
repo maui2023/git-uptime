@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-06T01:11:09.254140+00:00",
+  "generated_at": "2026-12-06T08:51:28.362817+00:00",
   "status": "operational",
   "summary": {
     "total": 5,
@@ -18,9 +18,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1722.85,
-      "last_checked": "2026-12-06T01:11:07.028408+00:00",
-      "last_successful_check": "2026-12-06T01:11:07.028408+00:00",
+      "response_time_ms": 1728.6,
+      "last_checked": "2026-12-06T08:51:26.017026+00:00",
+      "last_successful_check": "2026-12-06T08:51:26.017026+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -36,14 +36,14 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1323.98,
-      "last_checked": "2026-12-06T01:11:07.028712+00:00",
-      "last_successful_check": "2026-12-06T01:11:07.028712+00:00",
+      "response_time_ms": 1010.63,
+      "last_checked": "2026-12-06T08:51:26.017467+00:00",
+      "last_successful_check": "2026-12-06T08:51:26.017467+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
       "check_result": "success",
-      "uptime_30d": 99.01
+      "uptime_30d": 99.02
     },
     {
       "id": "github-status",
@@ -54,9 +54,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 226.77,
-      "last_checked": "2026-12-06T01:11:07.029065+00:00",
-      "last_successful_check": "2026-12-06T01:11:07.029065+00:00",
+      "response_time_ms": 48.31,
+      "last_checked": "2026-12-06T08:51:26.017770+00:00",
+      "last_successful_check": "2026-12-06T08:51:26.017770+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -72,14 +72,14 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1629.77,
-      "last_checked": "2026-12-06T01:11:07.029225+00:00",
-      "last_successful_check": "2026-12-06T01:11:07.029225+00:00",
+      "response_time_ms": 1345.33,
+      "last_checked": "2026-12-06T08:51:26.018280+00:00",
+      "last_successful_check": "2026-12-06T08:51:26.018280+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
       "check_result": "success",
-      "uptime_30d": 98.97
+      "uptime_30d": 98.98
     },
     {
       "id": "sabily-ai",
@@ -90,14 +90,14 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1505.16,
-      "last_checked": "2026-12-06T01:11:07.030281+00:00",
-      "last_successful_check": "2026-12-06T01:11:07.030281+00:00",
+      "response_time_ms": 1406.82,
+      "last_checked": "2026-12-06T08:51:26.018551+00:00",
+      "last_successful_check": "2026-12-06T08:51:26.018551+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
       "check_result": "success",
-      "uptime_30d": 95.88
+      "uptime_30d": 95.92
     }
   ]
 }
