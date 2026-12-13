@@ -1,6 +1,6 @@
 {
-  "generated_at": "2026-12-13T07:53:33.765299+00:00",
-  "overall_uptime_30d": 98.57,
+  "generated_at": "2026-12-13T23:19:06.551797+00:00",
+  "overall_uptime_30d": 98.54,
   "monitors": {
     "sabily-main": {
       "id": "sabily-main",
@@ -8,9 +8,9 @@
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
       "uptime_30d": 100.0,
-      "avg_response_time_24h": 937.5,
-      "total_checks_30d": 84,
-      "successful_checks_30d": 84,
+      "avg_response_time_24h": 1028.1,
+      "total_checks_30d": 82,
+      "successful_checks_30d": 82,
       "daily_history": [
         {
           "date": "2026-11-14",
@@ -219,8 +219,8 @@
           "date": "2026-12-13",
           "uptime_percentage": 100.0,
           "status": "UP",
-          "total_checks": 1,
-          "successful_checks": 1
+          "total_checks": 2,
+          "successful_checks": 2
         }
       ]
     },
@@ -229,10 +229,10 @@
       "name": "MPanel Hosting",
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
-      "uptime_30d": 98.81,
-      "avg_response_time_24h": 1191.1,
-      "total_checks_30d": 84,
-      "successful_checks_30d": 83,
+      "uptime_30d": 98.78,
+      "avg_response_time_24h": 1089.0,
+      "total_checks_30d": 82,
+      "successful_checks_30d": 81,
       "daily_history": [
         {
           "date": "2026-11-14",
@@ -441,8 +441,8 @@
           "date": "2026-12-13",
           "uptime_percentage": 100.0,
           "status": "UP",
-          "total_checks": 1,
-          "successful_checks": 1
+          "total_checks": 2,
+          "successful_checks": 2
         }
       ]
     },
@@ -452,9 +452,9 @@
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
       "uptime_30d": 100.0,
-      "avg_response_time_24h": 91.6,
-      "total_checks_30d": 84,
-      "successful_checks_30d": 84,
+      "avg_response_time_24h": 138.9,
+      "total_checks_30d": 82,
+      "successful_checks_30d": 82,
       "daily_history": [
         {
           "date": "2026-11-14",
@@ -663,8 +663,8 @@
           "date": "2026-12-13",
           "uptime_percentage": 100.0,
           "status": "UP",
-          "total_checks": 1,
-          "successful_checks": 1
+          "total_checks": 2,
+          "successful_checks": 2
         }
       ]
     },
@@ -673,10 +673,10 @@
       "name": "Commit KPST",
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
-      "uptime_30d": 98.81,
-      "avg_response_time_24h": 1416.5,
-      "total_checks_30d": 84,
-      "successful_checks_30d": 83,
+      "uptime_30d": 98.78,
+      "avg_response_time_24h": 1313.0,
+      "total_checks_30d": 82,
+      "successful_checks_30d": 81,
       "daily_history": [
         {
           "date": "2026-11-14",
@@ -885,8 +885,8 @@
           "date": "2026-12-13",
           "uptime_percentage": 100.0,
           "status": "UP",
-          "total_checks": 1,
-          "successful_checks": 1
+          "total_checks": 2,
+          "successful_checks": 2
         }
       ]
     },
@@ -895,10 +895,10 @@
       "name": "Sabily AI",
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
-      "uptime_30d": 95.24,
-      "avg_response_time_24h": 1965.8,
-      "total_checks_30d": 84,
-      "successful_checks_30d": 80,
+      "uptime_30d": 95.12,
+      "avg_response_time_24h": 1288.0,
+      "total_checks_30d": 82,
+      "successful_checks_30d": 78,
       "daily_history": [
         {
           "date": "2026-11-14",
@@ -1107,110 +1107,14 @@
           "date": "2026-12-13",
           "uptime_percentage": 100.0,
           "status": "UP",
-          "total_checks": 1,
-          "successful_checks": 1
+          "total_checks": 2,
+          "successful_checks": 2
         }
       ]
     }
   },
   "charts": {
     "response_time_24h": [
-      {
-        "time": "08:00",
-        "datetime": "2026-12-12 08:00",
-        "iso": "2026-12-12T08:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "09:00",
-        "datetime": "2026-12-12 09:00",
-        "iso": "2026-12-12T09:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "10:00",
-        "datetime": "2026-12-12 10:00",
-        "iso": "2026-12-12T10:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "11:00",
-        "datetime": "2026-12-12 11:00",
-        "iso": "2026-12-12T11:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "12:00",
-        "datetime": "2026-12-12 12:00",
-        "iso": "2026-12-12T12:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "13:00",
-        "datetime": "2026-12-12 13:00",
-        "iso": "2026-12-12T13:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "14:00",
-        "datetime": "2026-12-12 14:00",
-        "iso": "2026-12-12T14:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "15:00",
-        "datetime": "2026-12-12 15:00",
-        "iso": "2026-12-12T15:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "16:00",
-        "datetime": "2026-12-12 16:00",
-        "iso": "2026-12-12T16:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "17:00",
-        "datetime": "2026-12-12 17:00",
-        "iso": "2026-12-12T17:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "18:00",
-        "datetime": "2026-12-12 18:00",
-        "iso": "2026-12-12T18:00:00Z",
-        "avg_ms": 1199.1
-      },
-      {
-        "time": "19:00",
-        "datetime": "2026-12-12 19:00",
-        "iso": "2026-12-12T19:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "20:00",
-        "datetime": "2026-12-12 20:00",
-        "iso": "2026-12-12T20:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "21:00",
-        "datetime": "2026-12-12 21:00",
-        "iso": "2026-12-12T21:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "22:00",
-        "datetime": "2026-12-12 22:00",
-        "iso": "2026-12-12T22:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "23:00",
-        "datetime": "2026-12-12 23:00",
-        "iso": "2026-12-12T23:00:00Z",
-        "avg_ms": null
-      },
       {
         "time": "00:00",
         "datetime": "2026-12-13 00:00",
@@ -1258,6 +1162,102 @@
         "datetime": "2026-12-13 07:00",
         "iso": "2026-12-13T07:00:00Z",
         "avg_ms": 1041.9
+      },
+      {
+        "time": "08:00",
+        "datetime": "2026-12-13 08:00",
+        "iso": "2026-12-13T08:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "09:00",
+        "datetime": "2026-12-13 09:00",
+        "iso": "2026-12-13T09:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "10:00",
+        "datetime": "2026-12-13 10:00",
+        "iso": "2026-12-13T10:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "11:00",
+        "datetime": "2026-12-13 11:00",
+        "iso": "2026-12-13T11:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "12:00",
+        "datetime": "2026-12-13 12:00",
+        "iso": "2026-12-13T12:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "13:00",
+        "datetime": "2026-12-13 13:00",
+        "iso": "2026-12-13T13:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "14:00",
+        "datetime": "2026-12-13 14:00",
+        "iso": "2026-12-13T14:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "15:00",
+        "datetime": "2026-12-13 15:00",
+        "iso": "2026-12-13T15:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "16:00",
+        "datetime": "2026-12-13 16:00",
+        "iso": "2026-12-13T16:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "17:00",
+        "datetime": "2026-12-13 17:00",
+        "iso": "2026-12-13T17:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "18:00",
+        "datetime": "2026-12-13 18:00",
+        "iso": "2026-12-13T18:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "19:00",
+        "datetime": "2026-12-13 19:00",
+        "iso": "2026-12-13T19:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "20:00",
+        "datetime": "2026-12-13 20:00",
+        "iso": "2026-12-13T20:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "21:00",
+        "datetime": "2026-12-13 21:00",
+        "iso": "2026-12-13T21:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "22:00",
+        "datetime": "2026-12-13 22:00",
+        "iso": "2026-12-13T22:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "23:00",
+        "datetime": "2026-12-13 23:00",
+        "iso": "2026-12-13T23:00:00Z",
+        "avg_ms": 900.9
       }
     ],
     "availability_30d": [
