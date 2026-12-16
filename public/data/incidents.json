@@ -1,8 +1,42 @@
 {
-  "last_updated": "2026-12-16T14:51:53.050060+00:00",
-  "total_incidents": 1,
-  "active_incidents": 0,
+  "last_updated": "2026-12-16T22:25:24.250006+00:00",
+  "total_incidents": 3,
+  "active_incidents": 2,
   "incidents": [
+    {
+      "id": "inc-sabily-ai-20261216T222523",
+      "monitor_id": "sabily-ai",
+      "monitor_name": "Sabily AI",
+      "started_at": "2026-12-16T22:25:23.560557+00:00",
+      "resolved_at": null,
+      "duration_seconds": null,
+      "status": "investigating",
+      "error_description": "Connection failed: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)",
+      "updates": [
+        {
+          "timestamp": "2026-12-16T22:25:23.560557+00:00",
+          "status": "investigating",
+          "message": "Outage detected: Connection failed: [SSL: TLSV1_ALERT_INTERNAL_ERROR] tlsv1 alert internal error (_ssl.c:1011)"
+        }
+      ]
+    },
+    {
+      "id": "inc-sabily-main-20261216T222522",
+      "monitor_id": "sabily-main",
+      "monitor_name": "Sabily Enterprise",
+      "started_at": "2026-12-16T22:25:22.670977+00:00",
+      "resolved_at": null,
+      "duration_seconds": null,
+      "status": "investigating",
+      "error_description": "Connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
+      "updates": [
+        {
+          "timestamp": "2026-12-16T22:25:22.670977+00:00",
+          "status": "investigating",
+          "message": "Outage detected: Connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)"
+        }
+      ]
+    },
     {
       "id": "inc-sabily-ai-20261202T032836",
       "monitor_id": "sabily-ai",
