@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-17T19:52:45.094794+00:00",
+  "generated_at": "2026-12-17T23:12:02.410479+00:00",
   "status": "outage",
   "summary": {
     "total": 5,
@@ -19,13 +19,13 @@
       "state": "down",
       "http_status_code": null,
       "response_time_ms": null,
-      "last_checked": "2026-12-17T19:52:39.508742+00:00",
+      "last_checked": "2026-12-17T23:11:56.596573+00:00",
       "last_successful_check": "2026-12-16T03:39:43.850463+00:00",
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "error_category": "ssl_error",
       "error_message": "Connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
       "check_result": "failure",
-      "uptime_30d": 92.11
+      "uptime_30d": 90.91
     },
     {
       "id": "mpanel",
@@ -36,14 +36,14 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1009.17,
-      "last_checked": "2026-12-17T19:52:39.509020+00:00",
-      "last_successful_check": "2026-12-17T19:52:39.509020+00:00",
+      "response_time_ms": 971.41,
+      "last_checked": "2026-12-17T23:11:56.596812+00:00",
+      "last_successful_check": "2026-12-17T23:11:56.596812+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
       "check_result": "success",
-      "uptime_30d": 98.68
+      "uptime_30d": 98.7
     },
     {
       "id": "github-status",
@@ -54,9 +54,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 200.4,
-      "last_checked": "2026-12-17T19:52:39.509379+00:00",
-      "last_successful_check": "2026-12-17T19:52:39.509379+00:00",
+      "response_time_ms": 218.09,
+      "last_checked": "2026-12-17T23:11:56.597091+00:00",
+      "last_successful_check": "2026-12-17T23:11:56.597091+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -72,14 +72,14 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1199.69,
-      "last_checked": "2026-12-17T19:52:39.509584+00:00",
-      "last_successful_check": "2026-12-17T19:52:39.509584+00:00",
+      "response_time_ms": 1193.04,
+      "last_checked": "2026-12-17T23:11:56.597226+00:00",
+      "last_successful_check": "2026-12-17T23:11:56.597226+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
       "check_result": "success",
-      "uptime_30d": 98.68
+      "uptime_30d": 98.7
     },
     {
       "id": "sabily-ai",
@@ -91,13 +91,13 @@
       "state": "down",
       "http_status_code": null,
       "response_time_ms": null,
-      "last_checked": "2026-12-17T19:52:39.510640+00:00",
+      "last_checked": "2026-12-17T23:11:56.598059+00:00",
       "last_successful_check": "2026-12-16T03:39:43.852884+00:00",
-      "consecutive_failures": 6,
+      "consecutive_failures": 7,
       "error_category": "ssl_error",
       "error_message": "Connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
       "check_result": "failure",
-      "uptime_30d": 86.84
+      "uptime_30d": 85.71
     }
   ]
 }
