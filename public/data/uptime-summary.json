@@ -1,24 +1,17 @@
 {
-  "generated_at": "2026-12-28T19:29:36.079850+00:00",
-  "overall_uptime_30d": 74.57,
+  "generated_at": "2026-12-29T02:34:03.583663+00:00",
+  "overall_uptime_30d": 73.85,
   "monitors": {
     "sabily-main": {
       "id": "sabily-main",
       "name": "Sabily Enterprise",
       "uptime_24h": 0.0,
       "uptime_7d": 0.0,
-      "uptime_30d": 39.13,
+      "uptime_30d": 37.36,
       "avg_response_time_24h": null,
-      "total_checks_30d": 92,
-      "successful_checks_30d": 36,
+      "total_checks_30d": 91,
+      "successful_checks_30d": 34,
       "daily_history": [
-        {
-          "date": "2026-11-29",
-          "uptime_percentage": 100.0,
-          "status": "UP",
-          "total_checks": 4,
-          "successful_checks": 4
-        },
         {
           "date": "2026-11-30",
           "uptime_percentage": 100.0,
@@ -220,6 +213,13 @@
           "uptime_percentage": 0.0,
           "status": "DOWN",
           "total_checks": 3,
+          "successful_checks": 0
+        },
+        {
+          "date": "2026-12-29",
+          "uptime_percentage": 0.0,
+          "status": "DOWN",
+          "total_checks": 1,
           "successful_checks": 0
         }
       ]
@@ -229,18 +229,11 @@
       "name": "MPanel Hosting",
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
-      "uptime_30d": 98.91,
-      "avg_response_time_24h": 1096.0,
-      "total_checks_30d": 92,
-      "successful_checks_30d": 91,
+      "uptime_30d": 98.9,
+      "avg_response_time_24h": 1093.0,
+      "total_checks_30d": 91,
+      "successful_checks_30d": 90,
       "daily_history": [
-        {
-          "date": "2026-11-29",
-          "uptime_percentage": 100.0,
-          "status": "UP",
-          "total_checks": 4,
-          "successful_checks": 4
-        },
         {
           "date": "2026-11-30",
           "uptime_percentage": 100.0,
@@ -443,6 +436,13 @@
           "status": "UP",
           "total_checks": 3,
           "successful_checks": 3
+        },
+        {
+          "date": "2026-12-29",
+          "uptime_percentage": 100.0,
+          "status": "UP",
+          "total_checks": 1,
+          "successful_checks": 1
         }
       ]
     },
@@ -452,17 +452,10 @@
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
       "uptime_30d": 100.0,
-      "avg_response_time_24h": 125.8,
-      "total_checks_30d": 92,
-      "successful_checks_30d": 92,
+      "avg_response_time_24h": 105.7,
+      "total_checks_30d": 91,
+      "successful_checks_30d": 91,
       "daily_history": [
-        {
-          "date": "2026-11-29",
-          "uptime_percentage": 100.0,
-          "status": "UP",
-          "total_checks": 4,
-          "successful_checks": 4
-        },
         {
           "date": "2026-11-30",
           "uptime_percentage": 100.0,
@@ -665,6 +658,13 @@
           "status": "UP",
           "total_checks": 3,
           "successful_checks": 3
+        },
+        {
+          "date": "2026-12-29",
+          "uptime_percentage": 100.0,
+          "status": "UP",
+          "total_checks": 1,
+          "successful_checks": 1
         }
       ]
     },
@@ -673,18 +673,11 @@
       "name": "Commit KPST",
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
-      "uptime_30d": 98.91,
-      "avg_response_time_24h": 1355.8,
-      "total_checks_30d": 92,
-      "successful_checks_30d": 91,
+      "uptime_30d": 98.9,
+      "avg_response_time_24h": 1352.8,
+      "total_checks_30d": 91,
+      "successful_checks_30d": 90,
       "daily_history": [
-        {
-          "date": "2026-11-29",
-          "uptime_percentage": 100.0,
-          "status": "UP",
-          "total_checks": 4,
-          "successful_checks": 4
-        },
         {
           "date": "2026-11-30",
           "uptime_percentage": 100.0,
@@ -887,6 +880,13 @@
           "status": "UP",
           "total_checks": 3,
           "successful_checks": 3
+        },
+        {
+          "date": "2026-12-29",
+          "uptime_percentage": 100.0,
+          "status": "UP",
+          "total_checks": 1,
+          "successful_checks": 1
         }
       ]
     },
@@ -895,18 +895,11 @@
       "name": "Sabily AI",
       "uptime_24h": 0.0,
       "uptime_7d": 0.0,
-      "uptime_30d": 35.87,
+      "uptime_30d": 34.07,
       "avg_response_time_24h": null,
-      "total_checks_30d": 92,
-      "successful_checks_30d": 33,
+      "total_checks_30d": 91,
+      "successful_checks_30d": 31,
       "daily_history": [
-        {
-          "date": "2026-11-29",
-          "uptime_percentage": 100.0,
-          "status": "UP",
-          "total_checks": 4,
-          "successful_checks": 4
-        },
         {
           "date": "2026-11-30",
           "uptime_percentage": 100.0,
@@ -1109,54 +1102,19 @@
           "status": "DOWN",
           "total_checks": 3,
           "successful_checks": 0
+        },
+        {
+          "date": "2026-12-29",
+          "uptime_percentage": 0.0,
+          "status": "DOWN",
+          "total_checks": 1,
+          "successful_checks": 0
         }
       ]
     }
   },
   "charts": {
     "response_time_24h": [
-      {
-        "time": "20:00",
-        "datetime": "2026-12-27 20:00",
-        "iso": "2026-12-27T20:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "21:00",
-        "datetime": "2026-12-27 21:00",
-        "iso": "2026-12-27T21:00:00Z",
-        "avg_ms": 863.3
-      },
-      {
-        "time": "22:00",
-        "datetime": "2026-12-27 22:00",
-        "iso": "2026-12-27T22:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "23:00",
-        "datetime": "2026-12-27 23:00",
-        "iso": "2026-12-27T23:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "00:00",
-        "datetime": "2026-12-28 00:00",
-        "iso": "2026-12-28T00:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "01:00",
-        "datetime": "2026-12-28 01:00",
-        "iso": "2026-12-28T01:00:00Z",
-        "avg_ms": 824.6
-      },
-      {
-        "time": "02:00",
-        "datetime": "2026-12-28 02:00",
-        "iso": "2026-12-28T02:00:00Z",
-        "avg_ms": null
-      },
       {
         "time": "03:00",
         "datetime": "2026-12-28 03:00",
@@ -1258,13 +1216,51 @@
         "datetime": "2026-12-28 19:00",
         "iso": "2026-12-28T19:00:00Z",
         "avg_ms": 814.5
+      },
+      {
+        "time": "20:00",
+        "datetime": "2026-12-28 20:00",
+        "iso": "2026-12-28T20:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "21:00",
+        "datetime": "2026-12-28 21:00",
+        "iso": "2026-12-28T21:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "22:00",
+        "datetime": "2026-12-28 22:00",
+        "iso": "2026-12-28T22:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "23:00",
+        "datetime": "2026-12-28 23:00",
+        "iso": "2026-12-28T23:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "00:00",
+        "datetime": "2026-12-29 00:00",
+        "iso": "2026-12-29T00:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "01:00",
+        "datetime": "2026-12-29 01:00",
+        "iso": "2026-12-29T01:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "02:00",
+        "datetime": "2026-12-29 02:00",
+        "iso": "2026-12-29T02:00:00Z",
+        "avg_ms": 802.6
       }
     ],
     "availability_30d": [
-      {
-        "date": "2026-11-29",
-        "uptime_percentage": 100.0
-      },
       {
         "date": "2026-11-30",
         "uptime_percentage": 100.0
@@ -1380,13 +1376,13 @@
       {
         "date": "2026-12-28",
         "uptime_percentage": 60.0
+      },
+      {
+        "date": "2026-12-29",
+        "uptime_percentage": 60.0
       }
     ],
     "incident_frequency_30d": [
-      {
-        "date": "2026-11-29",
-        "count": 0
-      },
       {
         "date": "2026-11-30",
         "count": 0
@@ -1501,6 +1497,10 @@
       },
       {
         "date": "2026-12-28",
+        "count": 0
+      },
+      {
+        "date": "2026-12-29",
         "count": 0
       }
     ]
