@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-30T10:35:16.889701+00:00",
+  "generated_at": "2026-12-30T17:58:24.791012+00:00",
   "status": "outage",
   "summary": {
     "total": 5,
@@ -19,13 +19,13 @@
       "state": "down",
       "http_status_code": null,
       "response_time_ms": null,
-      "last_checked": "2026-12-30T10:35:11.518236+00:00",
+      "last_checked": "2026-12-30T17:58:19.648954+00:00",
       "last_successful_check": "2026-12-16T03:39:43.850463+00:00",
-      "consecutive_failures": 62,
+      "consecutive_failures": 63,
       "error_category": "ssl_error",
       "error_message": "Connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
       "check_result": "failure",
-      "uptime_30d": 32.61
+      "uptime_30d": 31.52
     },
     {
       "id": "mpanel",
@@ -36,9 +36,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1039.9,
-      "last_checked": "2026-12-30T10:35:11.518572+00:00",
-      "last_successful_check": "2026-12-30T10:35:11.518572+00:00",
+      "response_time_ms": 1050.55,
+      "last_checked": "2026-12-30T17:58:19.649311+00:00",
+      "last_successful_check": "2026-12-30T17:58:19.649311+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -54,9 +54,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 86.77,
-      "last_checked": "2026-12-30T10:35:11.519055+00:00",
-      "last_successful_check": "2026-12-30T10:35:11.519055+00:00",
+      "response_time_ms": 12.71,
+      "last_checked": "2026-12-30T17:58:19.649657+00:00",
+      "last_successful_check": "2026-12-30T17:58:19.649657+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -72,9 +72,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1308.15,
-      "last_checked": "2026-12-30T10:35:11.519330+00:00",
-      "last_successful_check": "2026-12-30T10:35:11.519330+00:00",
+      "response_time_ms": 1298.03,
+      "last_checked": "2026-12-30T17:58:19.649884+00:00",
+      "last_successful_check": "2026-12-30T17:58:19.649884+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -91,13 +91,13 @@
       "state": "down",
       "http_status_code": null,
       "response_time_ms": null,
-      "last_checked": "2026-12-30T10:35:11.520657+00:00",
+      "last_checked": "2026-12-30T17:58:19.650798+00:00",
       "last_successful_check": "2026-12-16T03:39:43.852884+00:00",
-      "consecutive_failures": 62,
+      "consecutive_failures": 63,
       "error_category": "ssl_error",
       "error_message": "Connection failed: [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl.c:1011)",
       "check_result": "failure",
-      "uptime_30d": 29.35
+      "uptime_30d": 28.26
     }
   ]
 }
