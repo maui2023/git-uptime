@@ -1,15 +1,15 @@
 {
-  "generated_at": "2026-12-31T11:39:07.212116+00:00",
-  "overall_uptime_30d": 71.49,
+  "generated_at": "2026-12-31T19:00:07.191100+00:00",
+  "overall_uptime_30d": 71.37,
   "monitors": {
     "sabily-main": {
       "id": "sabily-main",
       "name": "Sabily Enterprise",
       "uptime_24h": 0.0,
       "uptime_7d": 0.0,
-      "uptime_30d": 29.79,
+      "uptime_30d": 29.47,
       "avg_response_time_24h": null,
-      "total_checks_30d": 94,
+      "total_checks_30d": 95,
       "successful_checks_30d": 28,
       "daily_history": [
         {
@@ -219,7 +219,7 @@
           "date": "2026-12-31",
           "uptime_percentage": 0.0,
           "status": "DOWN",
-          "total_checks": 2,
+          "total_checks": 3,
           "successful_checks": 0
         }
       ]
@@ -230,9 +230,9 @@
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
       "uptime_30d": 100.0,
-      "avg_response_time_24h": 1080.6,
-      "total_checks_30d": 94,
-      "successful_checks_30d": 94,
+      "avg_response_time_24h": 1094.6,
+      "total_checks_30d": 95,
+      "successful_checks_30d": 95,
       "daily_history": [
         {
           "date": "2026-12-02",
@@ -441,8 +441,8 @@
           "date": "2026-12-31",
           "uptime_percentage": 100.0,
           "status": "UP",
-          "total_checks": 2,
-          "successful_checks": 2
+          "total_checks": 3,
+          "successful_checks": 3
         }
       ]
     },
@@ -452,9 +452,9 @@
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
       "uptime_30d": 100.0,
-      "avg_response_time_24h": 82.8,
-      "total_checks_30d": 94,
-      "successful_checks_30d": 94,
+      "avg_response_time_24h": 116.6,
+      "total_checks_30d": 95,
+      "successful_checks_30d": 95,
       "daily_history": [
         {
           "date": "2026-12-02",
@@ -663,8 +663,8 @@
           "date": "2026-12-31",
           "uptime_percentage": 100.0,
           "status": "UP",
-          "total_checks": 2,
-          "successful_checks": 2
+          "total_checks": 3,
+          "successful_checks": 3
         }
       ]
     },
@@ -674,9 +674,9 @@
       "uptime_24h": 100.0,
       "uptime_7d": 100.0,
       "uptime_30d": 100.0,
-      "avg_response_time_24h": 1284.8,
-      "total_checks_30d": 94,
-      "successful_checks_30d": 94,
+      "avg_response_time_24h": 1297.0,
+      "total_checks_30d": 95,
+      "successful_checks_30d": 95,
       "daily_history": [
         {
           "date": "2026-12-02",
@@ -885,8 +885,8 @@
           "date": "2026-12-31",
           "uptime_percentage": 100.0,
           "status": "UP",
-          "total_checks": 2,
-          "successful_checks": 2
+          "total_checks": 3,
+          "successful_checks": 3
         }
       ]
     },
@@ -895,9 +895,9 @@
       "name": "Sabily AI",
       "uptime_24h": 0.0,
       "uptime_7d": 0.0,
-      "uptime_30d": 27.66,
+      "uptime_30d": 27.37,
       "avg_response_time_24h": null,
-      "total_checks_30d": 94,
+      "total_checks_30d": 95,
       "successful_checks_30d": 26,
       "daily_history": [
         {
@@ -1107,7 +1107,7 @@
           "date": "2026-12-31",
           "uptime_percentage": 0.0,
           "status": "DOWN",
-          "total_checks": 2,
+          "total_checks": 3,
           "successful_checks": 0
         }
       ]
@@ -1115,54 +1115,6 @@
   },
   "charts": {
     "response_time_24h": [
-      {
-        "time": "12:00",
-        "datetime": "2026-12-30 12:00",
-        "iso": "2026-12-30T12:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "13:00",
-        "datetime": "2026-12-30 13:00",
-        "iso": "2026-12-30T13:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "14:00",
-        "datetime": "2026-12-30 14:00",
-        "iso": "2026-12-30T14:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "15:00",
-        "datetime": "2026-12-30 15:00",
-        "iso": "2026-12-30T15:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "16:00",
-        "datetime": "2026-12-30 16:00",
-        "iso": "2026-12-30T16:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "17:00",
-        "datetime": "2026-12-30 17:00",
-        "iso": "2026-12-30T17:00:00Z",
-        "avg_ms": 787.1
-      },
-      {
-        "time": "18:00",
-        "datetime": "2026-12-30 18:00",
-        "iso": "2026-12-30T18:00:00Z",
-        "avg_ms": null
-      },
-      {
-        "time": "19:00",
-        "datetime": "2026-12-30 19:00",
-        "iso": "2026-12-30T19:00:00Z",
-        "avg_ms": null
-      },
       {
         "time": "20:00",
         "datetime": "2026-12-30 20:00",
@@ -1258,6 +1210,54 @@
         "datetime": "2026-12-31 11:00",
         "iso": "2026-12-31T11:00:00Z",
         "avg_ms": 822.4
+      },
+      {
+        "time": "12:00",
+        "datetime": "2026-12-31 12:00",
+        "iso": "2026-12-31T12:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "13:00",
+        "datetime": "2026-12-31 13:00",
+        "iso": "2026-12-31T13:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "14:00",
+        "datetime": "2026-12-31 14:00",
+        "iso": "2026-12-31T14:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "15:00",
+        "datetime": "2026-12-31 15:00",
+        "iso": "2026-12-31T15:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "16:00",
+        "datetime": "2026-12-31 16:00",
+        "iso": "2026-12-31T16:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "17:00",
+        "datetime": "2026-12-31 17:00",
+        "iso": "2026-12-31T17:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "18:00",
+        "datetime": "2026-12-31 18:00",
+        "iso": "2026-12-31T18:00:00Z",
+        "avg_ms": null
+      },
+      {
+        "time": "19:00",
+        "datetime": "2026-12-31 19:00",
+        "iso": "2026-12-31T19:00:00Z",
+        "avg_ms": 867.0
       }
     ],
     "availability_30d": [
