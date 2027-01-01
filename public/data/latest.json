@@ -1,5 +1,5 @@
 {
-  "generated_at": "2027-01-01T15:28:59.055771+00:00",
+  "generated_at": "2027-01-01T21:47:17.510472+00:00",
   "status": "operational",
   "summary": {
     "total": 5,
@@ -18,14 +18,14 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1764.64,
-      "last_checked": "2027-01-01T15:28:56.721613+00:00",
-      "last_successful_check": "2027-01-01T15:28:56.721613+00:00",
+      "response_time_ms": 1117.9,
+      "last_checked": "2027-01-01T21:47:15.559373+00:00",
+      "last_successful_check": "2027-01-01T21:47:15.559373+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
       "check_result": "success",
-      "uptime_30d": 29.9
+      "uptime_30d": 30.61
     },
     {
       "id": "mpanel",
@@ -36,9 +36,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1074.84,
-      "last_checked": "2027-01-01T15:28:56.721934+00:00",
-      "last_successful_check": "2027-01-01T15:28:56.721934+00:00",
+      "response_time_ms": 1055.83,
+      "last_checked": "2027-01-01T21:47:15.559619+00:00",
+      "last_successful_check": "2027-01-01T21:47:15.559619+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -54,9 +54,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 49.96,
-      "last_checked": "2027-01-01T15:28:56.722310+00:00",
-      "last_successful_check": "2027-01-01T15:28:56.722310+00:00",
+      "response_time_ms": 81.13,
+      "last_checked": "2027-01-01T21:47:15.559885+00:00",
+      "last_successful_check": "2027-01-01T21:47:15.559885+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -72,9 +72,9 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1285.92,
-      "last_checked": "2027-01-01T15:28:56.722504+00:00",
-      "last_successful_check": "2027-01-01T15:28:56.722504+00:00",
+      "response_time_ms": 1329.15,
+      "last_checked": "2027-01-01T21:47:15.560026+00:00",
+      "last_successful_check": "2027-01-01T21:47:15.560026+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
@@ -90,14 +90,14 @@
       "status": "UP",
       "state": "operational",
       "http_status_code": 200,
-      "response_time_ms": 1439.44,
-      "last_checked": "2027-01-01T15:28:56.723596+00:00",
-      "last_successful_check": "2027-01-01T15:28:56.723596+00:00",
+      "response_time_ms": 1279.96,
+      "last_checked": "2027-01-01T21:47:15.560324+00:00",
+      "last_successful_check": "2027-01-01T21:47:15.560324+00:00",
       "consecutive_failures": 0,
       "error_category": null,
       "error_message": null,
       "check_result": "success",
-      "uptime_30d": 28.87
+      "uptime_30d": 29.59
     }
   ]
 }
